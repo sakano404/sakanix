@@ -264,12 +264,3 @@ def install_packages():
     _run(f"arch-chroot /mnt systemctl enable NetworkManager")
     ui.ok(f"Installed: {PACKAGES}")
 
-
-def config_ux():
-    """Config UX with dots files in /sources/config"""
-    ui.step("UX", "Configure user experience")
-
-    _run(f"mkdir /mnt/usr/share/backgrounds/sakanix", "Create backgrounds folder")
-    _run(f"cp sources/img/wallpapers/* /mnt/usr/share/backgrounds/sakanix", "Copy defaults wallpapers")
-    _run(f"cp sources/config/etc/xfce4-desktop.xml /mnt/etc/xdg/xfce4/xfconf/xfce-perchannel-xml/", "Copy xfce4-destkop.xml in /etc")
-    ui.ok("UX configured")

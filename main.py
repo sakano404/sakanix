@@ -34,7 +34,6 @@ def main():
     runner.install_bootloader()
     runner.install_de()
     runner.install_packages()
-    runner.config_ux()
 
     runner.print_summary()
 
